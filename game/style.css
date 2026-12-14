@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #14100d; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, 'Times New Roman', serif;
+  background:
+    radial-gradient(1100px 620px at 50% -10%, #3a2417 0%, rgba(58,36,23,0) 60%),
+    radial-gradient(900px 700px at 85% 110%, #1d2b33 0%, rgba(29,43,51,0) 55%),
+    #14100d;
+}
+#stage { width: min(1280px, 100vw); padding: 10px; }
+#board {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 1px rgba(255,190,110,.16);
+  cursor: pointer;
+  background: #201913;
+}
+#hint {
+  margin-top: 8px;
+  text-align: center;
+  color: #c9b18c;
+  font-size: 14px;
+  letter-spacing: .02em;
+}
